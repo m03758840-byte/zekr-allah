@@ -1,0 +1,6 @@
+​android/build.gradle
+​android/settings.gradle
+​android/gradle.properties
+​android/gradle/wrapper/gradle-wrapper.properties
+​android/app/src/main/AndroidManifest.xml
+​android/app/src/main/kotlin/com/example/zekr_allah/MainActivity.kt  
