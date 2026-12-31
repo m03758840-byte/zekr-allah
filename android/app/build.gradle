@@ -7,17 +7,16 @@ android {
     namespace = "com.example.zekr_allah"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
-    
-compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-   isCoreLibraryDesugaringEnabled = true 
-}
 
-}
-kotlinOptions {
-    jvmTarget = "17"
-}
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
 
     defaultConfig {
         applicationId = "com.example.zekr_allah"
@@ -29,7 +28,7 @@ kotlinOptions {
 
     buildTypes {
         release {
-            signingConfig = signingConfigs.getByName("debug") 
+            signingConfig signingConfigs.debug
         }
     }
 }
@@ -37,6 +36,7 @@ kotlinOptions {
 flutter {
     source = "../.."
 }
+
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
